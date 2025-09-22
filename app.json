@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "React Native TV App",
+    "slug": "react-native-tv-app",
+    "version": "1.0.0",
+    "orientation": "landscape",
+    "icon": "./assets/icon.svg",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/icon.svg",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.reactnativetv.app",
+      "requireFullScreen": true,
+      "userInterfaceStyle": "dark"
+    },
+    "android": {
+      "package": "com.reactnativetv.app",
+      "intentFilters": [
+        {
+          "action": "android.intent.action.MAIN",
+          "category": [
+            "android.intent.category.LAUNCHER",
+            "android.intent.category.LEANBACK_LAUNCHER"
+          ]
+        }
+      ]
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [],
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id"
+      }
+    }
+  }
+}
